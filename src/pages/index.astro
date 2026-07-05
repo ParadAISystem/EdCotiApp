@@ -1,0 +1,12 @@
+---
+import Layout from "../layouts/Layout.astro";
+import QuoteWizard from "@/components/wizard/QuoteWizard";
+---
+
+<Layout title="Cotizador de Eventos">
+  <main
+    class="flex h-screen flex-col items-center justify-center bg-gradient-to-br from-background via-muted to-background/50 overflow-hidden"
+  >
+    <QuoteWizard client:load />
+  </main>
+</Layout>
